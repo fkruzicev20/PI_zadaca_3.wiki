@@ -58,7 +58,7 @@ Trenutno nema potrebe za elaboracijom dodatnih aspekata.
 ## 3.	FUNKCIONALNI ZAHTJEVI
 Identifikator |  FZ1
 -|-
-Zahtjev | Sustav omogučuje odabir usluge
+Zahtjev | Sustav omogućuje odabir usluge
 -|-
 Obrazloženje | Osnovna svrha sustava je odabir usluge koja će se izvoditi
 -|-
@@ -82,7 +82,7 @@ Izvor/Porijeklo	| Zaposlenici obrta za usluge čišćenja
 
 Identifikator |  FZ3
 -|-
-Zahtjev | Sustav omogučuje pregled svih zakazanih i obavljenih usluga
+Zahtjev | Sustav omogućuje pregled svih zakazanih i obavljenih usluga
 -|-
 Obrazloženje | Osnovna svrha sustava je pregled zakazanih i obavljenih usluga
 -|-
@@ -94,7 +94,7 @@ Izvor/Porijeklo	| Zaposlenici obrta za usluge čišćenja
 
 Identifikator |  FZ4
 -|-
-Zahtjev | Sustav omogučuje uvid u zaposlenike i dodavanje 
+Zahtjev | Sustav omogućuje uvid u zaposlenike i dodavanje 
 -|-
 Obrazloženje | Svrha sustava je da vlasnica može vidjeti sve zaposlenike te dodati novoga
 -|-
@@ -106,7 +106,7 @@ Izvor/Porijeklo	| Zaposlenici obrta za usluge čišćenja
 
 Identifikator |  FZ5
 -|-
-Zahtjev | Sustav omogučuje evidenciju klijenata
+Zahtjev | Sustav omogućuje evidenciju klijenata
 -|-
 Obrazloženje | Svrha sustava je ta da se mogu pregledati svi klijenti
 -|-
@@ -118,7 +118,7 @@ Izvor/Porijeklo	| Zaposlenici obrta za usluge čišćenja
 
 Identifikator |  FZ6
 -|-
-Zahtjev | Sustav omogučuje izradu izvještaja 
+Zahtjev | Sustav omogućuje izradu izvještaja 
 -|-
 Obrazloženje | Svrha sustava je da može napraviti izvještaj o svim zaposlenicima i uslugama
 -|-
@@ -130,9 +130,9 @@ Izvor/Porijeklo	| Zaposlenici obrta za usluge čišćenja
 
 Identifikator |  FZ7
 -|-
-Zahtjev | Sustav omogučuje automatsko slanje podsjetnika klijentima
+Zahtjev | Sustav omogućuje automatsko slanje podsjetnika klijentima
 -|-
-Obrazloženje | Program bi trebao automatski poslati podsjetnik klijentima kako bi ih se obavjestilo o nadolazećem terminu obavljanja usluge.
+Obrazloženje | Program bi trebao automatski poslati podsjetnik klijentima kako bi ih se obavijestilo o nadolazećem terminu obavljanja usluge.
 -|-
 Način provjere | Napraviti ćemo termin za klijenta i provjeriti dali ih je sustav podsjetio.
 -|-
@@ -144,7 +144,7 @@ Identifikator |  FZ8
 -|-
 Zahtjev | Sustav omogućuje pregled napravljenog izvještaja
 -|-
-Obrazloženje | Sustav mora omogučit pregled svih napavljenih izvještaja
+Obrazloženje | Sustav mora omogućit pregled svih napravljenih izvještaja
 -|-
 Način provjere | Napraviti izvještaj te pregledati dali su zapisane u bazi
 -|-
@@ -156,7 +156,7 @@ Identifikator |  FZ9
 -|-
 Zahtjev | Sustav omogućuje Više profila sa različitim ovlastima samo autentificiranim korisnicima
 -|-
-Obrazloženje | Sustav mora omogučit prijavu u sustav korisnicima te njihove profile
+Obrazloženje | Sustav mora omogućit prijavu u sustav korisnicima te njihove profile
 -|-
 Način provjere | Upist dobre podatke te krive podatke da provjerimo dali radi samo na pravim korisnicima
 -|-
@@ -165,3 +165,38 @@ Prioritet [1-5]	| 3
 Izvor/Porijeklo	| Zaposlenici obrta za usluge čišćenja
 
 ### 3.1.	Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
+U inicijalnoj verziji softvera realizirani budu ovi zahtjevi:
+•	FZ1-Sustav omogućuje odabir usluge
+•	FZ2-Sustav omogućuje pregled svih usluga
+•	FZ3-Sustav omogućuje pregled svih zakazanih i obavljenih usluga
+•	FZ4-Sustav omogućuje uvid u zaposlenike i dodavanje 
+•	FZ6-Sustav omogućuje izradu izvještaja 
+•	FZ9-Sustav omogućuje Više profila sa različitim ovlastima samo autentificiranim korisnicima
+
+U narednim verzijama se planira realizacija ostalih zahtjeva:
+•	FZ5-Sustav omogućuje evidenciju klijenata
+•	FZ7-Sustav omogućuje automatsko slanje podsjetnika klijentima 
+•	FZ8-Sustav omogućuje pregled napravljenog izvještaja 
+
+## 4.	NEFUNKCIONALNI ZAHTJEVI
+
+### 4.1.	 Izgled softvera
+NFZ1-Sustav preko grafičkog sučelja ulazi u interakciju s korisnikom
+NFZ2-Sustav koristi formalan i korporativan stil
+
+### 4.2.	Upotrebljivost softvera
+NFZ3-sustav nudi provjeru ispravnosti
+
+### 4.3.	Performanse softvera
+NFZ4-Sustav može koristiti minimalno 5 korisnika istovremeno
+NFZ5-sustav je dostupan tijekom cijele godine
+
+### 4.4.	Izvođenje softvera i okruženje
+NFZ6-Sustav radi sa računalima s Windows 10 ili novijim OS-om
+
+### 4.5.	Sigurnost i privatnost
+NFZ7-sustav radi u skladu sa GDPR-om
+NFZ8-Sustav omogućava korištenje sustava samo autenticiranim korisnicima
+
+### 4.6.	Ostalo
+Nema identificiranih dodatnih nefunkcionalnih zahtjeva
