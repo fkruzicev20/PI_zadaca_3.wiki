@@ -200,3 +200,22 @@ NFZ8-Sustav omogućava korištenje sustava samo autenticiranim korisnicima
 
 ### 4.6.	Ostalo
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva
+
+## 5.	SKICE ZASLONA
+### 5.1 Skica prijave u sustav
+![image](https://user-images.githubusercontent.com/100692642/226318917-b41fc3fb-2d03-4c96-8ae6-0b9364216590.png)
+
+### 5.2 Skica ekrana vlasnice
+![image](https://user-images.githubusercontent.com/100692642/226319344-06f4bb2b-08b9-4eab-9415-ee98bce158c1.png)
+
+
+### 5.3 Skica ekrana zaposlenika
+![image](https://user-images.githubusercontent.com/100692642/226319426-46884fce-1078-4bb9-955f-0faf68815b4a.png)
+
+
+### 5.4 Skica menija svih zaposlenika
+![image](https://user-images.githubusercontent.com/100692642/226319524-d8bba9da-04d2-4c88-a0eb-8f92b9dce6fe.png)
+
+### 5.5 Prototip
+https://www.figma.com/file/g0n9OmmMYrIMuw5C9Qej7I/Untitled?t=5yCBNNQmEHPN61Q6-6
+https://www.figma.com/file/g0n9OmmMYrIMuw5C9Qej7I/Untitled?t=5yCBNNQmEHPN61Q6-1
