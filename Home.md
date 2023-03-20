@@ -56,3 +56,112 @@ U vrijeme izrade softverskog rješenja ne očekujem promjene pošto usluge za ko
 Trenutno nema potrebe za elaboracijom dodatnih aspekata.
 
 ## 3.	FUNKCIONALNI ZAHTJEVI
+Identifikator |  FZ1
+-|-
+Zahtjev | Sustav omogučuje odabir usluge
+-|-
+Obrazloženje | Osnovna svrha sustava je odabir usluge koja će se izvoditi
+-|-
+Način provjere | Usluge moraju biti zapisane u bazi podataka i dane  za odabir vlasnici.
+-|-
+Prioritet [1-5]	| 1
+-|-
+Izvor/Porijeklo	| Zaposlenici obrta za usluge čišćenja
+
+Identifikator |  FZ2
+-|-
+Zahtjev | Sustav omogućuje pregled svih usluga
+-|-
+Obrazloženje | Osnovna svrha sustava je pregled svih usluga koje nude
+-|-
+Način provjere | Zapisane usluge moraju biti vidljive vlasnici a zaposlenici trebaju vidjeti usluge koje su im dane za obavljanje
+-|-
+Prioritet [1-5]	| 2
+-|-
+Izvor/Porijeklo	| Zaposlenici obrta za usluge čišćenja
+
+Identifikator |  FZ3
+-|-
+Zahtjev | Sustav omogučuje pregled svih zakazanih i obavljenih usluga
+-|-
+Obrazloženje | Osnovna svrha sustava je pregled zakazanih i obavljenih usluga
+-|-
+Način provjere | Usluge koje su zakazane ili obavljene trebaju biti prikazane
+-|-
+Prioritet [1-5]	| 1
+-|-
+Izvor/Porijeklo	| Zaposlenici obrta za usluge čišćenja
+
+Identifikator |  FZ4
+-|-
+Zahtjev | Sustav omogučuje uvid u zaposlenike i dodavanje 
+-|-
+Obrazloženje | Svrha sustava je da vlasnica može vidjeti sve zaposlenike te dodati novoga
+-|-
+Način provjere | Zaposlenici trebaju biti zapisani u bazi podataka te bi se trebao moći dodati novi zaposlenik
+-|-
+Prioritet [1-5]	| 3
+-|-
+Izvor/Porijeklo	| Zaposlenici obrta za usluge čišćenja
+
+Identifikator |  FZ5
+-|-
+Zahtjev | Sustav omogučuje evidenciju klijenata
+-|-
+Obrazloženje | Svrha sustava je ta da se mogu pregledati svi klijenti
+-|-
+Način provjere | Vlasnica treba moći pregledati sve klijente koje su imali i njihove podatke koji su zapisani u bazi.
+-|-
+Prioritet [1-5]	| 2
+-|-
+Izvor/Porijeklo	| Zaposlenici obrta za usluge čišćenja
+
+Identifikator |  FZ6
+-|-
+Zahtjev | Sustav omogučuje izradu izvještaja 
+-|-
+Obrazloženje | Svrha sustava je da može napraviti izvještaj o svim zaposlenicima i uslugama
+-|-
+Način provjere | Izvještaj mora biti zapisan u bazi podatake i vidljiv vlasnici
+-|-
+Prioritet [1-5]	| 3
+-|-
+Izvor/Porijeklo	| Zaposlenici obrta za usluge čišćenja
+
+Identifikator |  FZ7
+-|-
+Zahtjev | Sustav omogučuje automatsko slanje podsjetnika klijentima
+-|-
+Obrazloženje | Program bi trebao automatski poslati podsjetnik klijentima kako bi ih se obavjestilo o nadolazećem terminu obavljanja usluge.
+-|-
+Način provjere | Napraviti ćemo termin za klijenta i provjeriti dali ih je sustav podsjetio.
+-|-
+Prioritet [1-5]	| 4
+-|-
+Izvor/Porijeklo	| Zaposlenici obrta za usluge čišćenja
+
+Identifikator |  FZ8
+-|-
+Zahtjev | Sustav omogućuje pregled napravljenog izvještaja
+-|-
+Obrazloženje | Sustav mora omogučit pregled svih napavljenih izvještaja
+-|-
+Način provjere | Napraviti izvještaj te pregledati dali su zapisane u bazi
+-|-
+Prioritet [1-5]	| 4
+-|-
+Izvor/Porijeklo	| Zaposlenici obrta za usluge čišćenja
+
+Identifikator |  FZ9
+-|-
+Zahtjev | Sustav omogućuje Više profila sa različitim ovlastima samo autentificiranim korisnicima
+-|-
+Obrazloženje | Sustav mora omogučit prijavu u sustav korisnicima te njihove profile
+-|-
+Način provjere | Upist dobre podatke te krive podatke da provjerimo dali radi samo na pravim korisnicima
+-|-
+Prioritet [1-5]	| 3
+-|-
+Izvor/Porijeklo	| Zaposlenici obrta za usluge čišćenja
+
+### 3.1.	Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
